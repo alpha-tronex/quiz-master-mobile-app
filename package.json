@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@alpha-tronex/quiz-shared": "https://github.com/alpha-tronex/quiz-shared/releases/download/v0.1.0/alpha-tronex-quiz-shared-0.1.0.tgz",
     "@expo/vector-icons": "^15.1.1",
     "@react-native-community/netinfo": "^11.5.2",
     "@react-navigation/bottom-tabs": "^7.18.18",
